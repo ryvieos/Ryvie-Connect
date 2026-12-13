@@ -1,6 +1,6 @@
 {
   "name": "ryvie-connect",
-  "version": "0.0.35",
+  "version": "0.0.36",
   "description": "Application desktop pour Ryvie avec détection de connexion locale/publique",
   "main": "src/main/main.js",
   "scripts": {
@@ -27,14 +27,14 @@
   },
   "license": "RSAL",
   "dependencies": {
-    "electron-log": "^5.4.3",
-    "electron-updater": "^6.1.7"
+    "electron-log": "^5.4.4",
+    "electron-updater": "^6.8.11"
   },
   "devDependencies": {
-    "electron": "^40.8.5",
-    "electron-builder": "^26.7.0",
-    "png-to-ico": "^3.0.1",
-    "sharp": "^0.34.5"
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "png-to-ico": "^3.0.2",
+    "sharp": "^0.35.6"
   },
   "overrides": {
     "got": "^11.8.5"
